@@ -1,0 +1,9 @@
+* sndfile-blob
+
+Foreign library collection for bodge-sndfile.
+
+|---------+-------------------------------------------------|
+| source  | git:https://github.com/borodust/sndfile-blob.git |
+| commit  | fa4e7e3                                         |
+| systems | sndfile-blob                                    |
+|---------+-------------------------------------------------|
