@@ -7,3 +7,4 @@ Foreign library collection for bodge-sndfile.
 | commit  | fa4e7e3                                         |
 | systems | sndfile-blob                                    |
 |---------+-------------------------------------------------|
+ 
